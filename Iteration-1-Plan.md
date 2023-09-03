@@ -16,3 +16,6 @@ A workable web app that displays poll questions and allows visitors to select a 
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/MeHappyLucky/projects/1/views/2).
+
+## Acceptance Criteria
+All the steps in this [Assignment](https://cpske.github.io/ISP/assignment/ku-polls/iteration1) is done.
