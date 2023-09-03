@@ -1,5 +1,5 @@
-1. User can see and vote on the polls
-2. User can check the vote results
-3. User can see all active polls
-4. Admin can edit and add polls
-5. Admin can see all polls active and expired
+1. Display a list of poll questions with multiple-choice answers.
+2. Visiter can select a poll question and vote for a choice. His vote is added to the total.
+3. Visitor can see total votes for each choice in a poll.
+4. Each poll has a publication date (start date) & is visible only on or after this date.
+5. Poll questions and choices can be added or changed using the admin interface.
