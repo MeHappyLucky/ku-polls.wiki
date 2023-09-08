@@ -4,3 +4,4 @@ Project documentation for KU Polls web application project.
 - [Requirements](https://github.com/MeHappyLucky/ku-polls/wiki/Requirements)
 - [Development Plan](https://github.com/MeHappyLucky/ku-polls/wiki/Development-Plan)
 - [Iteration 1 Plan](https://github.com/MeHappyLucky/ku-polls/wiki/Iteration-1-Plan)
+- [Iteration 2 Plan](https://github.com/MeHappyLucky/ku-polls/wiki/Iteration-2-Plan)
