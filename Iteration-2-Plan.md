@@ -7,7 +7,7 @@ The objective of this iteration is to add an end date to polls, improve the navi
 3. Add test methods to make sure that they're working as intended.
 
 ## Milestone
-1. A Beautiful menu and modern looking web-app, ease the eyes of users while trying not to be too crowded.
+1. The pages can be easily navigated around.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/MeHappyLucky/projects/1/views/3).
