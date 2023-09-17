@@ -2,7 +2,9 @@
 This iteration is for adding a authentication system, Visitor can signup and login/logout as User.
 
 ## Features
-1. Login/Logout system
+1. Visitor can login/logout as User.
+2. One User, One vote.
+3. Visitor can signup to make their account.
 
 ## Milestone
 1. User can only vote once, but still able to change their vote.
